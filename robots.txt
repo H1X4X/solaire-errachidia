@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://h1x4x.github.io/solaire-errachidia/sitemap.xml
