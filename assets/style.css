@@ -42,7 +42,7 @@ ul, ol { margin: 0; }
 .brand-mark { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, #e79a1a, #c2680a); color: #fff; display: grid; place-items: center; }
 .brand-mark svg { width: 19px; height: 19px; }
 .brand-text { font-weight: 800; }
-.brand-text span { color: var(--sun); }
+.brand-text span { color: var(--sun); margin-left: 3px; }
 .nav { display: flex; align-items: center; gap: 2px; margin-left: 8px; flex-wrap: wrap; }
 .nav a { padding: 7px 10px; border-radius: 6px; font-size: .85rem; font-weight: 500; color: var(--muted); }
 .nav a:hover { background: var(--sand); color: var(--ink); }
